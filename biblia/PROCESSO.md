@@ -75,6 +75,14 @@ em fonte oficial (vatican.va, CNBB).
     Objetos novos entram com fade no lugar. Troca de cena por fade cruzado.
   - Muitos detalhes: paredes com textura, vitrais, chão com piso/palha/pedras até embaixo, pessoas e animais apoiados no chão.
   - **Inovação no estilo:** antes de mudar o estilo, perguntar ao dono (pedido dele).
+  - **Resultado (dono, 28/11): o sino (estilo v2) foi o recorde do Instagram: 2,8 mil plays e 301 curtidas (antes, cores da
+    missa: 1,4 mil; quase todos os outros < 20).** O dono atribui ao 1º quadro já com cena + título (nada oculto) e aos detalhes.
+    **MANTER o v2 em todos os vídeos e ir aprimorando, sem mudar o estilo:**
+    - capa (tempo 0) = a cena mais bonita do vídeo, com o objeto/gesto do tema GRANDE e no centro, já completa, e o título legível;
+    - personagens e objetos grandes (escala ≥ 1,1 nas cenas de igreja), sem área vazia; fundo cheio de textura até embaixo;
+    - cada cena com 1 detalhe a mais que a anterior (vitrais, velas, flores, piso, luz), sem nada flutuando nem se mexendo à toa;
+    - conferir a capa em tamanho de celular (é ela que aparece no perfil e no feed).
+    - Observação: os 2 maiores sucessos (cores da missa, sino) são de coisas que a pessoa VÊ na missa; priorizar esse tipo de tema.
 - Modelo antigo (só referência): `videos/2026-11-23-peixe-ichthys/bib.html`.
 - **Riqueza e cores vivas (pedido do dono):** cada fala tem uma CENA ilustrada própria e detalhada (céu em degradê, sol,
   silhuetas, texturas de pedra/areia, água com reflexo, brilhos, partículas, objetos com luz e sombra), cores saturadas
