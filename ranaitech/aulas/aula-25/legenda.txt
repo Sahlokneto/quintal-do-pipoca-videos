@@ -1,0 +1,10 @@
+Fatiar uma lista é pegar só um pedaço dela, usando colchetes com o começo e o fim. Nesta aula o Cubinho pede pizzas[1:3] esperando três pizzas e só vêm duas. 😅
+
+🍕 pizzas[1:3] → ['milho', 'atum']
+👉 a contagem começa no zero
+👉 o número do fim não entra na fatia
+👉 começo vazio ([:2]) = começa do início
+
+Próxima aula: APIs! Curte, compartilha com um amigo e segue o canal pra não perder. 💛
+
+#programação #python #listas #aprenderprogramação #lógicadeprogramação
