@@ -40,7 +40,7 @@ tratar de coisas diferentes (ex.: um gesto + um objeto/tempo litúrgico, não 2 
 Ainda assim, não repetir o mesmo subtipo no mesmo dia (ex.: 2 de "ritos da missa"):
 - **Por trás da história** (assunto pouco discutido, com virada): Elias não subiu "na carruagem" (subiu no redemoinho) ✅ ·
   por que Jesus falava em parábolas (Mt 13:10-17) · a Arca de Noé: leitura literal × leitura simbólica · por que Jonas fugiu
-  para Társis · quem eram os magos · por que Deus mudou o nome de Abrão, Sarai, Jacó ✅ · o que era o maná · Enoque "andou com Deus".
+  para Társis · quem eram os magos · por que Deus mudou o nome de Abrão, Sarai, Jacó ✅ · o que era o maná (man hu?) ✅ · Enoque "andou com Deus".
 - **Ritos e costumes da Igreja** (de onde veio, quando surgiu, como mudou): por que o padre muda a cor da roupa (cores litúrgicas)
   · por que se faz o sinal da cruz ✅ · água benta na entrada ✅ · por que se ajoelha · origem do terço/rosário · o Advento e a coroa ✅ ·
   por que domingo é o dia do Senhor · por que a missa era em latim · origem do Pai-Nosso · como surgiram os sacramentos ·
@@ -49,7 +49,8 @@ Ainda assim, não repetir o mesmo subtipo no mesmo dia (ex.: 2 de "ritos da miss
   por que o Natal é em 25 de dezembro ✅ · o presépio (São Francisco, 1223) ✅ · por que o Papa usa branco · como é escolhido
   um Papa (conclave, fumaça) · o que é um santo e como alguém vira santo · por que as igrejas apontam para o leste ·
   o que significa "Amém" no fim da oração · por que se bate no peito no "Confesso a Deus" ✅ · velas no altar · por que o padre lava as mãos (lavabo) ✅ ·
-  o ano litúrgico começa no Advento ✅ · por que o padre beija o altar ✅.
+  o ano litúrgico começa no Advento ✅ · por que o padre beija o altar ✅ · a gotinha de água no vinho ✅ ·
+  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅.
 - **Como viver a fé (prático)**: como se comportar na missa (postura, celular, comunhão) · como rezar melhor (método simples,
   com base em Mt 6:5-13) · o que significa cada parte da missa · como ler a Bíblia pela primeira vez.
 - **História do cristianismo**: quando e por que surgiu · por que "cristãos" (At 11:26, Antioquia) ✅ · o peixe (ΙΧΘΥΣ) como
