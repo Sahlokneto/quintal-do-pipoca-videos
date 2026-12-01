@@ -1,0 +1,10 @@
+Uma API é como um garçom: o seu código faz um pedido e ela traz a resposta com os dados. Nesta aula o Cubinho pede pizza na API do clima e recebe um 404. 😅
+
+🌦️ r = requests.get('clima/hoje') → {'temp': 30}
+👉 404 = não encontrado (pedido errado)
+👉 200 = deu certo
+👉 r.json() transforma a resposta num dicionário
+
+Próxima aula: formatar textos! Curte, compartilha com um amigo e segue o canal pra não perder. 💛
+
+#programação #python #api #aprenderprogramação #lógicadeprogramação
