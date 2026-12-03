@@ -50,7 +50,7 @@ Ainda assim, não repetir o mesmo subtipo no mesmo dia (ex.: 2 de "ritos da miss
   um Papa (conclave, fumaça) · o que é um santo e como alguém vira santo · por que as igrejas apontam para o leste ·
   o que significa "Amém" no fim da oração · por que se bate no peito no "Confesso a Deus" ✅ · velas no altar ✅ · por que o padre lava as mãos (lavabo) ✅ ·
   o ano litúrgico começa no Advento ✅ · por que o padre beija o altar ✅ · a gotinha de água no vinho ✅ ·
-  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅ · as três cruzinhas antes do Evangelho ✅ · Missa do Galo ✅.
+  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅ · as três cruzinhas antes do Evangelho ✅ · Missa do Galo ✅ · o corporal (paninho branco do altar) ✅ · a saudação da paz ✅.
 - **Como viver a fé (prático)**: como se comportar na missa (postura, celular, comunhão) · como rezar melhor (método simples,
   com base em Mt 6:5-13) · o que significa cada parte da missa · como ler a Bíblia pela primeira vez.
 - **História do cristianismo**: quando e por que surgiu · por que "cristãos" (At 11:26, Antioquia) ✅ · o peixe (ΙΧΘΥΣ) como
@@ -133,6 +133,9 @@ Linguagem de leigo, termos explicados na mesma frase, números por extenso na fa
   nome/descrição e dos ícones do app). O texto das LINES = o texto falado.
   **Sincronia:** depois de `prep_audio.py`, rode `python3 ../../tools/caps.py . bib.html` (acha as pausas reais da voz e
   injeta `window.CAPS` na página). Sincronize também as animações com as palavras (use os tempos de `caps.json`).
+  **Atenção (03/12):** em falas com pausas longas o `caps.py` chegou a atrasar 2–3 s. O ElevenLabs já devolve o tempo de
+  cada palavra (`words[].start` em `creative_get_flow_run_status`): anote em um JSON e rode `python3 tools/elcaps.py <pasta> tempos.json`
+  depois do `caps.py`. Se o conector `ElevenLabs` pedir permissão, use o `ElevenLabs-eb9d1979` (mesma conta).
 - **Cores: variar a cada vídeo (pedido do dono, 23/11).** Os vídeos 1 e 2 usaram marrom/pergaminho. Não repetir a
   paleta do vídeo anterior: escolha uma da lista abaixo que combine com o tema e anote no `legenda.txt` qual foi usada.
   Troque o gradiente do fundo (`bg`), a cor das letras hebraicas/títulos, a poeira, o brilho e a borda dos cartões.
