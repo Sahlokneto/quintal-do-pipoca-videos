@@ -1,0 +1,10 @@
+Com a f-string você coloca variáveis direto dentro do texto: é só pôr a letra f antes das aspas e a variável entre chaves. Nesta aula o Cubinho esquece o f e a pizza da Ana sai "crua": Olá, {nome}! 😅
+
+🍕 print(f'Olá, {nome}!') → Olá, Ana!
+👉 A letra f vem antes das aspas
+👉 A variável (ou uma conta) vai entre chaves { }
+👉 {preco:.2f} mostra o número com 2 casas: 13.50
+
+Próxima aula: ordenar listas! Curte, compartilha com um amigo e segue o canal pra não perder. 💛
+
+#programação #python #fstring #aprenderprogramação #lógicadeprogramação
