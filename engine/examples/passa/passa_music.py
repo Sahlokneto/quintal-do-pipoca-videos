@@ -1,0 +1,31 @@
+import sys,os,json;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
+from qp_music import *
+D=json.load(open(sys.argv[1]))['TL'];T=D['T'];EV=D['EV']
+jingle(0,T['R1'],bpm=108,semi=0,g=0.45,full=False)
+jingle(T['R1'],T['C1'],bpm=108,semi=0,g=0.6)
+jingle(T['C1']+0.6,T['R2'],bpm=100,semi=-3,g=0.35,full=False)
+jingle(T['R2'],T['C2'],bpm=108,semi=2,g=0.6)
+jingle(T['C2']+0.6,T['R3'],bpm=100,semi=-1,g=0.35,full=False)
+jingle(T['R3'],T['C3'],bpm=114,semi=4,g=0.6)
+jingle(T['ESC']+1.0,T['TUG'],bpm=108,semi=0,g=0.35,full=False)
+jingle(T['TUG'],T['WIN'],bpm=120,semi=-2,g=0.45,full=False)
+for k in range(int((T['WIN']-T['TUG'])/0.5)):add(T['TUG']+k*0.5,tom(43,0.5),0.35)
+jingle(T['YAY'],T['DANCE'],bpm=108,semi=5,g=0.5)
+for t,ty in EV:
+  if ty=='bark':bark(t,0.3);bark(t+0.25,0.25)
+  if ty=='ta':fanfare(t,0.2)
+  if ty=='up':slide(t,300,700,0.35,0.15)
+  if ty=='go':whistle(t,0.5,0.18)
+  if ty=='catch':slide(t,900,300,0.3,0.15);add(t+0.3,bell(84,0.4),0.25)
+  if ty=='ask':add(t,bell(76,0.3),0.2);add(t+0.15,bell(81,0.4),0.2)
+  if ty=='ding':add(t,bell(88,0.6),0.3)
+  if ty=='whoosh':whoosh(t,0.5,0.35);boing(t+0.2,0.15)
+  if ty=='laugh':giggle(t,0.13,8)
+  if ty=='grr':
+    for k in range(4):bark(t+k*0.35,0.18)
+  if ty=='thud':thud(t,0.5);boing(t+0.1,0.2)
+  if ty=='confetti':fanfare(t,0.32);add(t,clap(),1.0)
+jingle(T['DANCE'],T['END'],bpm=108,semi=5,g=1.0,claps=True)
+e=T['END']-1.6
+add(e,bell(65,1.5),0.3);add(e,bell(69,1.5),0.25);add(e,bell(72,1.5),0.25);add(e,bell(77,1.5),0.3)
+save(sys.argv[2])
