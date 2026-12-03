@@ -50,7 +50,7 @@ Ainda assim, não repetir o mesmo subtipo no mesmo dia (ex.: 2 de "ritos da miss
   um Papa (conclave, fumaça) · o que é um santo e como alguém vira santo · por que as igrejas apontam para o leste ·
   o que significa "Amém" no fim da oração · por que se bate no peito no "Confesso a Deus" ✅ · velas no altar ✅ · por que o padre lava as mãos (lavabo) ✅ ·
   o ano litúrgico começa no Advento ✅ · por que o padre beija o altar ✅ · a gotinha de água no vinho ✅ ·
-  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅ · as três cruzinhas antes do Evangelho ✅ · Missa do Galo ✅ · o corporal (paninho branco do altar) ✅ · a saudação da paz ✅.
+  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅ · as três cruzinhas antes do Evangelho ✅ · Missa do Galo ✅ · o corporal (paninho branco do altar) ✅ · a saudação da paz ✅ · batina vermelha × preta dos coroinhas (pergunta de inscrita) ✅.
 - **Como viver a fé (prático)**: como se comportar na missa (postura, celular, comunhão) · como rezar melhor (método simples,
   com base em Mt 6:5-13) · o que significa cada parte da missa · como ler a Bíblia pela primeira vez.
 - **História do cristianismo**: quando e por que surgiu · por que "cristãos" (At 11:26, Antioquia) ✅ · o peixe (ΙΧΘΥΣ) como
@@ -64,6 +64,11 @@ com respeito e diga QUEM pensa assim ("muitos Padres da Igreja liam como símbol
 como fato histórico"). Nunca afirme como fato uma interpretação. Ritos da missa = "na Igreja Católica"; sem atacar outras
 igrejas. Prática/procedimento: confirme no Catecismo da Igreja Católica, na Instrução Geral do Missal Romano (IGMR) ou
 em fonte oficial (vatican.va, CNBB).
+
+#### 2.1.1 Perguntas do público (dono, 03/12)
+Quando um inscrito perguntar algo nos comentários, o dono pode pedir um vídeo-resposta: dizer na fala que a pergunta veio de um(a)
+inscrito(a) do canal no YouTube (o vídeo também vai para Instagram e TikTok), falar o nome e mostrar o @ no cartão da capa e no final,
+e fechar convidando: "Tem uma dúvida? Deixa nos comentários, que ela pode virar vídeo!". Exemplo: `videos/2026-12-03-batina-coroinha`.
 
 ### 2.2 Formato: SÓ 2D (decisão do dono, 23/11 — vídeos 3D cancelados)
 - **Modelo atual (dono, 27/11: "é nesse estilo pra cima"): `videos/2026-11-27-sino-consagracao/bib.html` e
