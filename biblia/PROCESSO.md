@@ -69,6 +69,7 @@ em fonte oficial (vatican.va, CNBB).
 Quando um inscrito perguntar algo nos comentários, o dono pode pedir um vídeo-resposta: dizer na fala que a pergunta veio de um(a)
 inscrito(a) do canal no YouTube (o vídeo também vai para Instagram e TikTok), falar o nome e mostrar o @ no cartão da capa e no final,
 e fechar convidando: "Tem uma dúvida? Deixa nos comentários, que ela pode virar vídeo!". Exemplo: `videos/2026-12-03-batina-coroinha`.
+**Respostas a comentários que dizem que o vídeo errou (dono, 04/12):** NUNCA dar razão ao comentarista (nada de "você tem razão"). Responder com educação explicando os costumes, a regra da Igreja e as fontes (ex.: IGMR 339: cada país define a veste de quem serve no altar; nomes e cores variam por lugar), sem afirmar nada falso.
 
 ### 2.2 Formato: SÓ 2D (decisão do dono, 23/11 — vídeos 3D cancelados)
 - **Modelo atual (dono, 27/11: "é nesse estilo pra cima"): `videos/2026-11-27-sino-consagracao/bib.html` e
