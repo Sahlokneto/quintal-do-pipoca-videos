@@ -1,0 +1,10 @@
+Com o sort, o Python coloca a lista em ordem: do menor pro maior. Nesta aula o Cubinho guarda o resultado do sort numa variável nova e recebe None: "minhas notas sumiram!" 😅
+
+📋 notas.sort() → [5, 7, 10]
+👉 sort() arruma a própria lista e não devolve nada (por isso o None)
+👉 sorted(notas) cria uma lista nova, já em ordem
+👉 reverse=True inverte: do maior pro menor, ótimo pra ranking
+
+Próxima aula: procurar na lista com in! Curte, compartilha com um amigo e segue o canal pra não perder. 💛
+
+#programação #python #listas #aprenderprogramação #lógicadeprogramação
