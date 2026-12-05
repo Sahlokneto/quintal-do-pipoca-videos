@@ -1,0 +1,27 @@
+import sys,os,json;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
+from qp_music import *
+D=json.load(open(sys.argv[1]))['TL'];T=D['T'];EV=D['EV']
+jingle(0,T['S0'],bpm=126,semi=0,g=0.4,full=False)
+jingle(T['S0'],T['TURBO'],bpm=126,semi=3,g=0.6,claps=True)
+jingle(T['TURBO'],T['LAND'],bpm=168,semi=5,g=0.6)
+jingle(T['LAND'],27.0,bpm=126,semi=3,g=0.6,claps=True)
+jingle(27.0,T['BF'],bpm=100,semi=0,g=0.35,full=False)
+jingle(T['WIN'],T['DANCE'],bpm=126,semi=2,g=0.5)
+for t,ty in EV:
+  if ty=='bark':bark(t,0.3);bark(t+0.25,0.25)
+  if ty=='ta':fanfare(t,0.25)
+  if ty=='whistle':whistle(t,0.7,0.3)
+  if ty=='pop':plop(t,74,0.35)
+  if ty=='spin':trill(t,0.8,0.12)
+  if ty=='wobble':slide(t,600,350,0.9,0.12)
+  if ty=='thud':thud(t,0.5)
+  if ty=='laugh':giggle(t,0.13,8)
+  if ty=='turbo':slide(t,300,1200,1.7,0.12)
+  if ty=='boing':boing(t,0.25);whoosh(t,0.6,0.35)
+  if ty=='sneeze':slide(t,500,900,0.3,0.15);add(t+0.35,clap(),1.2)
+  if ty=='confetti':fanfare(t,0.32);add(t,clap(),1.0)
+for k in range(8):tick(27.5+k*0.45,0.12,k%2==0)
+jingle(T['DANCE'],T['END'],bpm=126,semi=2,g=1.0,claps=True)
+e=T['END']-1.6
+add(e,bell(62,1.5),0.3);add(e,bell(66,1.5),0.25);add(e,bell(69,1.5),0.25);add(e,bell(74,1.5),0.3)
+save(sys.argv[2])

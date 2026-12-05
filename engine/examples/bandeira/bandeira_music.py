@@ -1,0 +1,26 @@
+import sys,os,json;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
+from qp_music import *
+D=json.load(open(sys.argv[1]))['TL'];T=D['T'];EV=D['EV']
+jingle(0,T['R1'],bpm=122,semi=0,g=0.4,full=False)
+jingle(T['R1'],T['R2'],bpm=144,semi=2,g=0.55)
+jingle(T['R2'],T['CH'],bpm=150,semi=4,g=0.6)
+jingle(T['CH'],T['PLANT'],bpm=160,semi=5,g=0.65,claps=True)
+jingle(T['PLANT'],T['WIN'],bpm=122,semi=0,g=0.3,full=False)
+jingle(T['WIN'],T['DANCE'],bpm=122,semi=2,g=0.5)
+for t,ty in EV:
+  if ty=='bark':bark(t,0.3);bark(t+0.25,0.25)
+  if ty=='ta':fanfare(t,0.25)
+  if ty=='whistle':whistle(t,0.7,0.3)
+  if ty=='whoosh':whoosh(t,0.5,0.35)
+  if ty=='freeze':add(t,bell(84,0.8),0.35);trill(t+0.1,0.5,0.1)
+  if ty=='unfreeze':add(t,bell(79,0.4),0.3);add(t+0.15,bell(86,0.6),0.3)
+  if ty=='pop':plop(t,74,0.35)
+  if ty=='boing':boing(t,0.2)
+  if ty=='huh':slide(t,400,700,0.4,0.12)
+  if ty=='thud':thud(t,0.5)
+  if ty=='dizzy':slide(t,900,300,1.0,0.12)
+  if ty=='confetti':fanfare(t,0.32);add(t,clap(),1.0)
+jingle(T['DANCE'],T['END'],bpm=122,semi=2,g=1.0,claps=True)
+e=T['END']-1.6
+add(e,bell(62,1.5),0.3);add(e,bell(66,1.5),0.25);add(e,bell(69,1.5),0.25);add(e,bell(74,1.5),0.3)
+save(sys.argv[2])
