@@ -47,14 +47,14 @@ Ainda assim, não repetir o mesmo subtipo no mesmo dia (ex.: 2 de "ritos da miss
   cores da missa ✅ · por que o padre não casa (celibato: quando virou regra) · o que é a hóstia e por que é redonda ✅ ·
   por que o sino toca na consagração ✅ · incenso: de onde vem ✅ · por que a Quaresma tem 40 dias · Quarta-feira de Cinzas ·
   por que o Natal é em 25 de dezembro ✅ · o presépio (São Francisco, 1223) ✅ · por que o Papa usa branco · como é escolhido
-  um Papa (conclave, fumaça) · o que é um santo e como alguém vira santo · por que as igrejas apontam para o leste ·
+  um Papa (conclave, fumaça) · o que é um santo e como alguém vira santo · por que as igrejas apontam para o leste ✅ ·
   o que significa "Amém" (o Amém da comunhão) ✅ · por que se bate no peito no "Confesso a Deus" ✅ · velas no altar ✅ · por que o padre lava as mãos (lavabo) ✅ ·
   o ano litúrgico começa no Advento ✅ · por que o padre beija o altar ✅ · a gotinha de água no vinho ✅ ·
-  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅ · as três cruzinhas antes do Evangelho ✅ · Missa do Galo ✅ · o corporal (paninho branco do altar) ✅ · a saudação da paz ✅ · batina vermelha × preta dos coroinhas (pergunta de inscrita) ✅ · o pedacinho da hóstia no cálice (fração/fermentum) ✅ · a casula do padre ("casinha") ✅ · festa da Imaculada Conceição (8/12: é sobre Maria, não sobre o Natal; Aparecida é uma N. S. da Conceição) ✅.
+  a luzinha vermelha do sacrário (lâmpada do Santíssimo) ✅ · as três cruzinhas antes do Evangelho ✅ · Missa do Galo ✅ · o corporal (paninho branco do altar) ✅ · a saudação da paz ✅ · batina vermelha × preta dos coroinhas (pergunta de inscrita) ✅ · o pedacinho da hóstia no cálice (fração/fermentum) ✅ · a casula do padre ("casinha") ✅ · festa da Imaculada Conceição (8/12: é sobre Maria, não sobre o Natal; Aparecida é uma N. S. da Conceição) ✅ · por que não se canta o Glória no Advento ✅.
 - **Como viver a fé (prático)**: como se comportar na missa (postura, celular, comunhão) · como rezar melhor (método simples,
   com base em Mt 6:5-13) · o que significa cada parte da missa · como ler a Bíblia pela primeira vez.
 - **História do cristianismo**: quando e por que surgiu · por que "cristãos" (At 11:26, Antioquia) ✅ · o peixe (ΙΧΘΥΣ) como
-  símbolo secreto ✅ · catacumbas (não eram esconderijo) ✅ · São Nicolau, o bispo por trás do Papai Noel (6/12) ✅ · como a Bíblia foi montada · por que existem Bíblias católica e protestante com nº de livros diferente.
+  símbolo secreto ✅ · catacumbas (não eram esconderijo) ✅ · São Nicolau, o bispo por trás do Papai Noel (6/12) ✅ · como a Bíblia foi montada · por que existem Bíblias católica e protestante com nº de livros diferente ✅.
 - **Palavras originais e arqueologia** (a linha antiga continua, mas no máximo 1 por dia).
 **Fuja do batido:** antes de escolher, pense "isso já é muito postado?" (ex.: Davi e Golias, nascimento de Jesus, 10
 pragas, Sansão). Prefira o detalhe que quase ninguém conhece. Busque também `curiosidades bíblicas pouco conhecidas` e
