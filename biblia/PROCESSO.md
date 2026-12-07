@@ -171,9 +171,8 @@ usa no máximo 3; nunca agende um 4º vídeo no YouTube no mesmo dia. Instagram 
 Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_create` com os 3 destinos → publicar só após aprovação do dono.
 
 ## 7. Rotina diária (tarefa agendada; escala do dono, 23/11)
-- **Escala:** rode `python3 tools/escala.py` (na raiz do repositório). Ele diz quantos vídeos fazer HOJE e os horários:
-  - dia do RanaiTech (23/11, 25/11, 27/11… um dia sim, um não) → **2 vídeos: 12:00 e 19:00**;
-  - dia sem RanaiTech → **3 vídeos: 12:00, 15:00 e 19:00** (Brasília, -03:00).
+- **Escala (dono, 07/12):** **3 vídeos TODO DIA: 12:00, 15:00 e 19:00** (Brasília, -03:00). O RanaiTech foi pausado.
+  `python3 tools/escala.py` (na raiz do repositório) confirma os horários.
 - Orçamento ElevenLabs (Creator, ~121 mil caracteres/mês; RanaiTech usa ~13 mil/mês em dias alternados): cada vídeo
   ≈1.000–1.200 caracteres. Confira o saldo (`account_get_usage`) antes; se faltar menos de 1.300 × (vídeos de hoje)
   até o limite, faça só o que couber e avise o dono.
