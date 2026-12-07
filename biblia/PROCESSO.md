@@ -25,7 +25,7 @@ hebraico/grego mostrada na tela; (3) prova externa (arqueologia, historiadores, 
 - Costumes/objetos: camelo e agulha ✅ · cores da missa ✅ · véu do templo · INRI · coroa de espinhos · por que 30 moedas · sandália na rua (Rute) · lavar os pés · pão sem fermento.
 - Parábolas explicadas: filho pródigo (o pai correndo era vergonha) · bom samaritano (quem eram os samaritanos) · dez virgens (lâmpadas e óleo) · semeador · ovelha perdida.
 - Números/padrões: 7 · 40 · 12 · 3 dias · 153 peixes.
-- Arqueologia/história: tanque de Siloé ✅ · Pedra de Pilatos · ossário de Caifás · Estela de Tel Dan ("Casa de Davi") · Manuscritos do Mar Morto · Muralha de Jericó · Piscina de Betesda · casa de Pedro em Cafarnaum · selos de Ezequias e Isaías.
+- Arqueologia/história: tanque de Siloé ✅ · Pedra de Pilatos · ossário de Caifás · Estela de Tel Dan ("Casa de Davi") ✅ · Manuscritos do Mar Morto · Muralha de Jericó · Piscina de Betesda · casa de Pedro em Cafarnaum · selos de Ezequias e Isaías.
 - Mapas: lugares da Bíblia hoje (Babilônia = Iraque, Ninive = Mossul, Éfeso = Turquia…).
 
 ### 2.1 Linha editorial ampliada (pedido do dono, 23/11): NÃO só hebraico/grego
