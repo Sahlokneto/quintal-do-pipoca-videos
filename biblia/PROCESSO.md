@@ -65,6 +65,15 @@ como fato histórico"). Nunca afirme como fato uma interpretação. Ritos da mis
 igrejas. Prática/procedimento: confirme no Catecismo da Igreja Católica, na Instrução Geral do Missal Romano (IGMR) ou
 em fonte oficial (vatican.va, CNBB).
 
+#### 2.1.0 Pedido do dono para TERÇA 08/12/2026 (obrigatório nesse dia)
+Um dos 3 vídeos de 08/12 deve ser sobre a **consagração a Nossa Senhora** que muitas igrejas fazem no dia 8 de dezembro
+(solenidade da Imaculada Conceição): o que é consagrar-se a Maria, de onde vem (São Luís Maria Grignion de Montfort,
+"Tratado da Verdadeira Devoção", preparação de 33 dias que, para terminar em 8/12, começa em 5/11; consagrações ao Imaculado
+Coração de Maria feitas por papas) e **o passo a passo** de como a pessoa faz (preparação, confissão, comunhão, oração de
+consagração). Pesquise antes se há consagração especial em 2026 (nacional, diocesana, do Papa) e confirme em fonte oficial
+(vatican.va, CNBB, dioceses). Não repetir o vídeo da Imaculada Conceição de 05/12: o foco é a CONSAGRAÇÃO.
+Atribuir tradições ("segundo São Luís de Montfort"), sem dizer que é obrigatória. Depois de feito, marque ✅ aqui.
+
 #### 2.1.1 Perguntas do público (dono, 03/12)
 Quando um inscrito perguntar algo nos comentários, o dono pode pedir um vídeo-resposta: dizer na fala que a pergunta veio de um(a)
 inscrito(a) do canal no YouTube (o vídeo também vai para Instagram e TikTok), falar o nome e mostrar o @ no cartão da capa e no final,
