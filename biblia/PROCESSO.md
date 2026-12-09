@@ -182,7 +182,7 @@ Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_cre
 ## 7. Rotina diária (tarefa agendada; escala do dono, 23/11)
 - **Escala (dono, 07/12):** **3 vídeos TODO DIA: 12:00, 15:00 e 19:00** (Brasília, -03:00). O RanaiTech foi pausado.
   `python3 tools/escala.py` (na raiz do repositório) confirma os horários.
-  **Exceção (dono, 09/12/2026):** em 15/12 e 16/12/2026 só **2 vídeos (12:00 e 19:00)**, porque o saldo do ElevenLabs só renova por volta de 16/12. Nesses dias: 2 de ritos e costumes da Igreja (seção 2.1).
+  **Saldo curto (dono, 09/12/2026):** a escala NÃO muda, tente sempre os 3 vídeos. Se o saldo do ElevenLabs não der para todos, faça os que couberem (na ordem 12:00, 19:00, 15:00) e avise o dono.
 - Orçamento ElevenLabs (Creator, ~121 mil caracteres/mês; RanaiTech usa ~13 mil/mês em dias alternados): cada vídeo
   ≈1.000–1.200 caracteres. Confira o saldo (`account_get_usage`) antes; se faltar menos de 1.300 × (vídeos de hoje)
   até o limite, faça só o que couber e avise o dono.
