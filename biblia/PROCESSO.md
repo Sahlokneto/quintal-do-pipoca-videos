@@ -74,6 +74,18 @@ consagração). Pesquise antes se há consagração especial em 2026 (nacional, 
 (vatican.va, CNBB, dioceses). Não repetir o vídeo da Imaculada Conceição de 05/12: o foco é a CONSAGRAÇÃO.
 Atribuir tradições ("segundo São Luís de Montfort"), sem dizer que é obrigatória. Depois de feito, marque ✅ aqui. ✅ (feito em 08/12: `videos/2026-12-08-consagracao-a-maria`)
 
+#### 2.1.0-B TESTE DO DONO PARA SEXTA 11/12/2026 (obrigatório nesse dia; vale acima das proporções da 2.1 e de "tipos diferentes no mesmo dia")
+**Os 3 vídeos de 11/12 devem ser TODOS de rituais, processos e curiosidades da Igreja** (o que acontece e o que se vê na missa,
+nos sacramentos e dentro da igreja). **Nada** de história bíblica, arqueologia, palavra original solta ou devoção/santo. O "vídeo livre"
+NÃO existe nesse dia. Os 3 tratam de coisas diferentes (ex.: um objeto + um gesto/ritual + uma curiosidade da igreja).
+Por quê (números de 10/12, Instagram): rosa do Advento 26,1 mil · batina dos coroinhas 16,9 mil · sino 4,4 mil · pedacinho da hóstia 3,8 mil;
+já os de Bíblia/história ficaram quase todos abaixo de 400 (casa de Davi 377, capítulos 354, Jonas 241, Loreto 140 no mesmo dia).
+O que os campeões têm em comum: algo que a pessoa VÊ na missa + pergunta simples + (no rosa) data próxima, "domingo que vem".
+Ideias ainda não feitas (confirmar em fonte oficial antes): as 12 cruzes na parede da igreja (dedicação) · a relíquia de santo no altar ·
+a estola (padre reta × diácono atravessada) · o anel, a mitra e o báculo do bispo · por que o padre se deita no chão na ordenação ·
+o óleo do crisma/batismo · a cruz de cinza · o véu do cálice · por que há poucas flores no Advento.
+Não repetir os ✅ da 2.1. Em 12/12 comparar os resultados com os dias anteriores e contar ao dono; manter ou não é decisão dele.
+
 #### 2.1.1 Perguntas do público (dono, 03/12)
 Quando um inscrito perguntar algo nos comentários, o dono pode pedir um vídeo-resposta: dizer na fala que a pergunta veio de um(a)
 inscrito(a) do canal no YouTube (o vídeo também vai para Instagram e TikTok), falar o nome e mostrar o @ no cartão da capa e no final,
