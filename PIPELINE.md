@@ -79,14 +79,35 @@ Obs.: a máquina da nuvem tem 2 núcleos: renderize com 2 processos (`render.js 
 `node tools/ev.js work/<nome>.html "expr"` avalia uma expressão na página (útil para depurar estados).
 Obs.: `work/h` precisa ser um link para `../h` (three.js): `ln -sf ../h engine/work/h`.
 
-## Formato novo em teste: "Pipoca Mandou" (brincadeira cantada, 20-30 s)
-Baseado na análise de 09/12/2026 (Reels infantis que viralizam): música CANTADA em português, dança no quadro 1, palavras grandes na tela, sem balões, loop.
-- Música: ElevenLabs Music v2.5 com letra própria (nó "music", lyrics_type custom). Transcrever com Scribe para pegar o segundo de cada comando;
-  cortar introdução sem voz em múltiplos de compasso (grade de 120 bpm) — ver `examples/mandou/roteiro.md` e `examples/bichos/roteiro.md`.
-- Textos dos comandos com ffmpeg drawtext (Poppins-Bold) no topo; card "Siga" com `cta.py <in> <out> 4.0` (vídeo curto).
-- **Regra do dono (10/12/2026): cada vídeo tem que ter ENCENAÇÃO PRÓPRIA.** Mesma dinâmica, mas nunca o mesmo molde: mudar cenário,
-  formação dos personagens, movimentação e ângulo de câmera a cada comando e de um vídeo para o outro (ex.: Bichos v2 = lagoinha com vitórias-régias
-  no sapo, roda vista de cima no passarinho, desfile de lado no elefante, aproximação de fininho no gatinho). Não reaproveitar a câmera fixa do teste 1.
+## FORMATO OFICIAL desde 11/12/2026: "Pipoca Mandou" (brincadeira cantada) — decisão do dono
+Todos os vídeos diários do Quintal do Pipoca agora são neste formato (as brincadeiras de 60 s com balões foram aposentadas).
+Modelo completo: `engine/examples/bichos3/` (roteiro.md + b3_spec.js) e o vídeo `videos/teste-pipoca-mandou-bichos/pipoca-mandou-bichos.mp4`.
+**Estrutura (pedido do dono):** música de ~40-50 s, 100 bpm, com 4 comandos de um TEMA cantados DUAS vezes:
+1. Abertura: close no Pipoca + título "PIPOCA MANDOU / <TEMA>!" (texto grande).
+2. **1ª rodada — cada criança sozinha:** em cada comando, o Pipoca dá a ordem num close (ângulo diferente a cada vez) e a câmera CORTA para UMA
+   criança fazendo aquela parte num canto diferente do quintal (ex.: Léo na lagoinha, Bia na árvore, Teo no caminho da casa, Duda na mesa de piquenique).
+3. "Agora todo mundo junto!": plano do alto com todos correndo para o meio.
+4. **2ª rodada — todos juntos** fazendo os 4 comandos, com cenário/formação/câmera próprios em cada um (roda vista de cima, desfile de lado, etc.).
+5. Final: piada curta do Pipoca, todos apontam para a câmera ("Agora é a sua vez!"), "Pipoca mandou!" + confete, card Siga nos últimos ~3,5 s.
+**Regra do dono (10/12): cada vídeo com ENCENAÇÃO PRÓPRIA** — mesma dinâmica, mas mudar cenário, formação, movimentos e câmera
+a cada comando e de um vídeo para o outro (troque também qual criança faz qual parte e em que canto do quintal). Nada de câmera fixa.
+**Música (ElevenLabs, conector `ElevenLabs-eb9d1979`, ferramentas creative_*):**
+- Nó music `eleven_music_v2_5`, lyrics_type custom, duration_seconds ~52, prompt: canção infantil brasileira, 100 BPM, voz clara e devagar, coro de
+  crianças respondendo, "vocals start right on the first beat". Letra: [Intro] Pipoca mandou! / [Verse 1] 4 × ("Pipoca mandou, mandou... <COMANDO>!" +
+  resposta curta) / [Verse 2] "Agora todo mundo junto!" + os mesmos 4 / [Outro] "Agora é a sua vez! Pipoca mandou!".
+- **1 versão só** (generations_count 1) e **1 transcrição** (creative_attach_reference_file com a URL + creative_transcribe_audio eleven_scribe_v1)
+  para pegar o segundo de cada palavra. Custo ≈ 1.100 créditos por vídeo — confira `account_get_usage` antes (o canal Segredos usa o mesmo saldo).
+- Baixe o MP3 com curl (o domínio elevenlabsusercontent.com funciona). Ache a grade de batidas (fluxo espectral, ver roteiros) e corte a introdução
+  sem voz deixando ~1 compasso antes do primeiro "Pipoca mandou". Se a transcrição mostrar palavra errada numa rodada, remonte a faixa com
+  trechos certos cortados no tempo (múltiplos de 8 batidas, crossfade 30 ms), como no Bichos v3.
+**Montagem:** textos dos comandos com ffmpeg drawtext (Poppins-Bold, cor por comando, y≈0.10 da altura, até ~11 letras por linha a 98-150 px);
+`python3 tools/cta.py in.mp4 out.mp4 3.5`; capa com mkthumb + thumbtext ("PIPOCA MANDOU!" + chamada + faixa "BRINCADEIRA CANTADA").
+Pasta: `videos/video-N/` (N continua) com `<slug>.mp4`, `thumb-<slug>.png`, `descricao.txt`, `musica-<slug>.mp3`.
+**Temas já feitos (não repetir):** Pipoca Mandou (pula/agacha/gira/late) · Bichos (sapo/passarinho/elefante/gatinho).
+**Ideias de temas:** Fazenda (vaca, galinha, porco, cavalo) · Fundo do mar (peixe, polvo, caranguejo, baleia) · Profissões (bombeiro, cozinheiro,
+astronauta, médico) · Esportes (futebol, natação, bicicleta, basquete) · Transportes (trem, avião, barco, carro) · Instrumentos (tambor, violão,
+flauta, piano) · Natal (Papai Noel, rena, boneco de neve, presente) · Emoções (feliz, bravo, susto, sono) · Dinossauros · Corpo (palma, pé,
+cabeça, barriga) · Cores (pega algo AZUL...). Atualize a lista a cada vídeo.
 
 ## Passo a passo
 ```
