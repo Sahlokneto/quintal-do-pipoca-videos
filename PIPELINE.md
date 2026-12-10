@@ -78,6 +78,15 @@ Obs.: a máquina da nuvem tem 2 núcleos: renderize com 2 processos (`render.js 
 `node tools/ev.js work/<nome>.html "expr"` avalia uma expressão na página (útil para depurar estados).
 Obs.: `work/h` precisa ser um link para `../h` (three.js): `ln -sf ../h engine/work/h`.
 
+## Formato novo em teste: "Pipoca Mandou" (brincadeira cantada, 20-30 s)
+Baseado na análise de 09/12/2026 (Reels infantis que viralizam): música CANTADA em português, dança no quadro 1, palavras grandes na tela, sem balões, loop.
+- Música: ElevenLabs Music v2.5 com letra própria (nó "music", lyrics_type custom). Transcrever com Scribe para pegar o segundo de cada comando;
+  cortar introdução sem voz em múltiplos de compasso (grade de 120 bpm) — ver `examples/mandou/roteiro.md` e `examples/bichos/roteiro.md`.
+- Textos dos comandos com ffmpeg drawtext (Poppins-Bold) no topo; card "Siga" com `cta.py <in> <out> 4.0` (vídeo curto).
+- **Regra do dono (10/12/2026): cada vídeo tem que ter ENCENAÇÃO PRÓPRIA.** Mesma dinâmica, mas nunca o mesmo molde: mudar cenário,
+  formação dos personagens, movimentação e ângulo de câmera a cada comando e de um vídeo para o outro (ex.: Bichos v2 = lagoinha com vitórias-régias
+  no sapo, roda vista de cima no passarinho, desfile de lado no elefante, aproximação de fininho no gatinho). Não reaproveitar a câmera fixa do teste 1.
+
 ## Passo a passo
 ```
 cd engine && mkdir -p work && cd work  (ou trabalhe direto em engine/)
