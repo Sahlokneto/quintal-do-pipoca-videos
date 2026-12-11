@@ -81,9 +81,9 @@ NÃO existe nesse dia. Os 3 tratam de coisas diferentes (ex.: um objeto + um ges
 Por quê (números de 10/12, Instagram): rosa do Advento 26,1 mil · batina dos coroinhas 16,9 mil · sino 4,4 mil · pedacinho da hóstia 3,8 mil;
 já os de Bíblia/história ficaram quase todos abaixo de 400 (casa de Davi 377, capítulos 354, Jonas 241, Loreto 140 no mesmo dia).
 O que os campeões têm em comum: algo que a pessoa VÊ na missa + pergunta simples + (no rosa) data próxima, "domingo que vem".
-Ideias ainda não feitas (confirmar em fonte oficial antes): as 12 cruzes na parede da igreja (dedicação) · a relíquia de santo no altar ·
-a estola (padre reta × diácono atravessada) · o anel, a mitra e o báculo do bispo · por que o padre se deita no chão na ordenação ·
-o óleo do crisma/batismo · a cruz de cinza · o véu do cálice · por que há poucas flores no Advento.
+Ideias ainda não feitas (confirmar em fonte oficial antes): as 12 cruzes na parede da igreja (dedicação) ✅ · a relíquia de santo no altar ·
+a estola (padre reta × diácono atravessada) ✅ · o anel, a mitra e o báculo do bispo · por que o padre se deita no chão na ordenação ·
+o óleo do crisma/batismo · a cruz de cinza · o véu do cálice · por que há poucas flores no Advento ✅. (Feitos em 11/12: `videos/2026-12-11-estola`, `-cruzes-na-parede`, `-flores-no-advento`.)
 Não repetir os ✅ da 2.1. Em 12/12 comparar os resultados com os dias anteriores e contar ao dono; manter ou não é decisão dele.
 
 #### 2.1.1 Perguntas do público (dono, 03/12)
