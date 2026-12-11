@@ -103,11 +103,18 @@ a cada comando e de um vídeo para o outro (troque também qual criança faz qua
 **Montagem:** textos dos comandos com ffmpeg drawtext (Poppins-Bold, cor por comando, y≈0.10 da altura, até ~11 letras por linha a 98-150 px);
 `python3 tools/cta.py in.mp4 out.mp4 3.5`; capa com mkthumb + thumbtext ("PIPOCA MANDOU!" + chamada + faixa "BRINCADEIRA CANTADA").
 Pasta: `videos/video-N/` (N continua) com `<slug>.mp4`, `thumb-<slug>.png`, `descricao.txt`, `musica-<slug>.mp3`.
-**Temas já feitos (não repetir):** Pipoca Mandou (pula/agacha/gira/late) · Bichos (sapo/passarinho/elefante/gatinho).
+**Temas já feitos (não repetir):** Pipoca Mandou (pula/agacha/gira/late) · Bichos (sapo/passarinho/elefante/gatinho)
+· 80. Natal (Papai Noel/rena/boneco de neve/presente — Pipoca sai da última caixa) · 81. Fazenda (vaquinha/galinha/porquinho/cavalo — Pipoca pula na lama)
+· 82. Corpinho (palminha/bater o pé/mão na cabeça/mão na barriga — maçã cai na cabeça do Pipoca, ele fica de barriga pra cima).
+**Motor genérico NOVO (11/12): `engine/examples/pm/`** — `pm_core.js` monta todo o formato a partir dos tempos da música (P1/K1/P2/K2 = "Pipoca" e palavra do comando em cada rodada,
+RUNT, OUTT, FINT, END); o spec do tema só define cantos (SPOT), formações da 2ª rodada (F2/DF2), poses (POSE/DOGPOSE), objetos (EXTRA) e câmeras.
+`sh examples/pm/build.sh natal` → work/natal.html. Exemplos: `natal_spec.js`, `fazenda_spec.js`, `corpo_spec.js`. Música: `pm_music_asm.py` (cortes da faixa nos
+inícios de linha, com mapa das palavras); textos grandes: `python3 tools/pmtext.py quadros textos.json saida` (ver `*_txt.json`). Gere as 3 músicas de uma vez
+(3 nós no mesmo flow, ~390 créditos cada + transcrição ~290).
 **Ideias de temas:** Fazenda (vaca, galinha, porco, cavalo) · Fundo do mar (peixe, polvo, caranguejo, baleia) · Profissões (bombeiro, cozinheiro,
 astronauta, médico) · Esportes (futebol, natação, bicicleta, basquete) · Transportes (trem, avião, barco, carro) · Instrumentos (tambor, violão,
 flauta, piano) · Natal (Papai Noel, rena, boneco de neve, presente) · Emoções (feliz, bravo, susto, sono) · Dinossauros · Corpo (palma, pé,
-cabeça, barriga) · Cores (pega algo AZUL...). Atualize a lista a cada vídeo.
+cabeça, barriga) · Cores (pega algo AZUL...). Atualize a lista a cada vídeo. (Natal, Fazenda e Corpo já usados.)
 
 ## Passo a passo
 ```
@@ -144,7 +151,7 @@ Descrição:
 ```
 
 ## Onde salvar
-- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 79).
+- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 82).
 - Computador do dono (se a sessão estiver ligada ao PC): `D:\Neto\Videos_Claude_RanaiTech\Youtube_AuAuBrincadeiras\video-N\` (mesmos arquivos).
 
 ## Publicação (vidIQ) — o mesmo vídeo vai para 3 contas, num único rascunho
