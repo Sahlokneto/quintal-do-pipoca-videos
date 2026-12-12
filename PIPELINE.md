@@ -79,8 +79,27 @@ Obs.: a máquina da nuvem tem 2 núcleos: renderize com 2 processos (`render.js 
 `node tools/ev.js work/<nome>.html "expr"` avalia uma expressão na página (útil para depurar estados).
 Obs.: `work/h` precisa ser um link para `../h` (three.js): `ln -sf ../h engine/work/h`.
 
-## FORMATO OFICIAL desde 11/12/2026: "Pipoca Mandou" (brincadeira cantada) — decisão do dono
-Todos os vídeos diários do Quintal do Pipoca agora são neste formato (as brincadeiras de 60 s com balões foram aposentadas).
+## REGRA ATUAL (decisão do dono, 12/12/2026): MÚSICA VARIADA, NADA DE FORMATO FIXO
+O "Pipoca Mandou" NÃO é mais o padrão (palavras do dono: "tem que variar as músicas, histórias, ritmo... tem que ser aleatório").
+Cada vídeo continua sendo **música infantil original com a turma e o Pipoca**, mas o tipo de música, o ritmo, a história, a voz e a encenação
+mudam a cada vídeo. "Pipoca Mandou" pode aparecer de vez em quando como UM dos tipos, nunca mais de 1 em cada ~10 vídeos.
+**Como escolher a música de cada vídeo (obrigatório):**
+1. `python3 engine/tools/sorteio_musica.py 3 --gravar` sorteia 3 fichas diferentes entre si (ritmo brasileiro/estrangeiro, tipo de música —
+   história cantada, gestos, acumulativa, eco, contagem, rotina, dança inventada, aprendizado, roda, ninar —, tema, voz, BPM, duração)
+   evitando o que saiu nos últimos dias (registro em `videos/musicas_usadas.tsv`). Pode trocar um item da ficha se não combinar, mas mantenha a variedade.
+2. Escreva a LETRA ORIGINAL em português seguindo o `molde_letra` da ficha (frases curtas, refrão grudento, o Pipoca com papel engraçado,
+   nada de copiar música conhecida). Mande para a ElevenLabs (nó music `eleven_music_v2_5`, lyrics_type custom, duration_seconds da ficha,
+   prompt = `prompt_elevenlabs` da ficha), 1 versão por música; as 3 no mesmo flow.
+3. Transcreva as 3 juntas (WAV concatenado → creative_create_asset_upload/PUT/finalize → creative_transcribe_audio) para ter o tempo de cada palavra.
+   Se a ElevenLabs pular/trocar trechos, remonte com `examples/pm/pm_music_asm2.py` (segmentos).
+4. **Roteiro a partir da letra:** cada verso/refrão vira um plano ou ação (quem faz o quê, onde no quintal, câmera), sincronizado pelos tempos
+   da transcrição; o refrão pode repetir a coreografia, as estrofes mudam de cenário/câmera. Monte com `qp_lib2.js` (`trk`, `fit`, `kidEnd`)
+   ou adapte o `examples/pm/pm_core.js` quando a estrutura for de comandos. Textos grandes na tela (refrão, palavras-chave) com `tools/pmtext.py`.
+5. Título/descrição/thumbnail no padrão, com o nome da música (não "Pipoca Mandou") e hashtags do tema.
+Regras de qualidade (roteiro, vertical, ninguém cortado, sem atravessar, card Siga no fim) continuam valendo.
+
+## (HISTÓRICO) Formato "Pipoca Mandou" usado de 11/12 a 12/12/2026 — agora só um dos tipos possíveis, raramente
+(Foi o formato fixo por 2 dias; o dono pediu variedade em 12/12. Use a seção acima.)
 Modelo completo: `engine/examples/bichos3/` (roteiro.md + b3_spec.js) e o vídeo `videos/teste-pipoca-mandou-bichos/pipoca-mandou-bichos.mp4`.
 **Estrutura (pedido do dono):** música de ~40-50 s, 100 bpm, com 4 comandos de um TEMA cantados DUAS vezes:
 1. Abertura: close no Pipoca + título "PIPOCA MANDOU / <TEMA>!" (texto grande).
