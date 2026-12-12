@@ -81,10 +81,11 @@ NÃO existe nesse dia. Os 3 tratam de coisas diferentes (ex.: um objeto + um ges
 Por quê (números de 10/12, Instagram): rosa do Advento 26,1 mil · batina dos coroinhas 16,9 mil · sino 4,4 mil · pedacinho da hóstia 3,8 mil;
 já os de Bíblia/história ficaram quase todos abaixo de 400 (casa de Davi 377, capítulos 354, Jonas 241, Loreto 140 no mesmo dia).
 O que os campeões têm em comum: algo que a pessoa VÊ na missa + pergunta simples + (no rosa) data próxima, "domingo que vem".
-Ideias ainda não feitas (confirmar em fonte oficial antes): as 12 cruzes na parede da igreja (dedicação) ✅ · a relíquia de santo no altar ·
-a estola (padre reta × diácono atravessada) ✅ · o anel, a mitra e o báculo do bispo · por que o padre se deita no chão na ordenação ·
+Ideias ainda não feitas (confirmar em fonte oficial antes): as 12 cruzes na parede da igreja (dedicação) ✅ · a relíquia de santo no altar ✅ ·
+a estola (padre reta × diácono atravessada) ✅ · o anel, a mitra e o báculo do bispo · por que o padre se deita no chão na ordenação ✅ (prostração: Sexta-feira Santa + ordenação) ·
 o óleo do crisma/batismo · a cruz de cinza · o véu do cálice · por que há poucas flores no Advento ✅. (Feitos em 11/12: `videos/2026-12-11-estola`, `-cruzes-na-parede`, `-flores-no-advento`.)
 Não repetir os ✅ da 2.1. Em 12/12 comparar os resultados com os dias anteriores e contar ao dono; manter ou não é decisão dele.
+**Resultado (Instagram, lido em 12/12 de manhã):** 11/12 (só rituais): estola 2.462 · cruzes 2.286 · flores 1.307 (média ≈ 2.018); 10/12: patena 1.571 · antífonas do Ó 1.430 · Loreto 290 (≈ 1.097); 09/12: pia 1.677 · Pai-Nosso 1.627 · capítulos 384 (≈ 1.229). Os de Bíblia/história/devoção seguem baixos (Jonas 244, Loreto 290, capítulos 384). Feitos em 12/12: `videos/2026-12-12-reliquia-no-altar`, `-padre-deitado-no-chao` e (livre, data do dia) `-guadalupe-tilma`.
 
 #### 2.1.1 Perguntas do público (dono, 03/12)
 Quando um inscrito perguntar algo nos comentários, o dono pode pedir um vídeo-resposta: dizer na fala que a pergunta veio de um(a)
