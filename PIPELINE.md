@@ -106,6 +106,8 @@ Pasta: `videos/video-N/` (N continua) com `<slug>.mp4`, `thumb-<slug>.png`, `des
 **Temas já feitos (não repetir):** Pipoca Mandou (pula/agacha/gira/late) · Bichos (sapo/passarinho/elefante/gatinho)
 · 80. Natal (Papai Noel/rena/boneco de neve/presente — Pipoca sai da última caixa) · 81. Fazenda (vaquinha/galinha/porquinho/cavalo — Pipoca pula na lama)
 · 82. Corpinho (palminha/bater o pé/mão na cabeça/mão na barriga — maçã cai na cabeça do Pipoca, ele fica de barriga pra cima).
+· 83. Fundo do Mar (peixinho/polvinho/caranguejo/baleia — siri belisca o rabo do Pipoca de máscara de mergulho) · 84. Transportes (trenzinho/aviãozinho/barquinho/carrinho — Pipoca locomotiva, capitão da canoa e motorista; o boné voa)
+· 85. Instrumentos (tambor/violão/flauta/piano — Pipoca de maestro sobe no teclado gigante).
 **Motor genérico NOVO (11/12): `engine/examples/pm/`** — `pm_core.js` monta todo o formato a partir dos tempos da música (P1/K1/P2/K2 = "Pipoca" e palavra do comando em cada rodada,
 RUNT, OUTT, FINT, END); o spec do tema só define cantos (SPOT), formações da 2ª rodada (F2/DF2), poses (POSE/DOGPOSE), objetos (EXTRA) e câmeras.
 `sh examples/pm/build.sh natal` → work/natal.html. Exemplos: `natal_spec.js`, `fazenda_spec.js`, `corpo_spec.js`. Música: `pm_music_asm.py` (cortes da faixa nos
@@ -114,7 +116,12 @@ inícios de linha, com mapa das palavras); textos grandes: `python3 tools/pmtext
 **Ideias de temas:** Fazenda (vaca, galinha, porco, cavalo) · Fundo do mar (peixe, polvo, caranguejo, baleia) · Profissões (bombeiro, cozinheiro,
 astronauta, médico) · Esportes (futebol, natação, bicicleta, basquete) · Transportes (trem, avião, barco, carro) · Instrumentos (tambor, violão,
 flauta, piano) · Natal (Papai Noel, rena, boneco de neve, presente) · Emoções (feliz, bravo, susto, sono) · Dinossauros · Corpo (palma, pé,
-cabeça, barriga) · Cores (pega algo AZUL...). Atualize a lista a cada vídeo. (Natal, Fazenda e Corpo já usados.)
+cabeça, barriga) · Cores (pega algo AZUL...). Atualize a lista a cada vídeo. (Natal, Fazenda, Corpo, Fundo do mar, Transportes e Instrumentos já usados.)
+**Dicas de 12/12:** a transcrição pode ser feita UMA vez para as 3 músicas juntas (concatene os 3 WAV, creative_create_asset_upload + PUT + finalize, ~860 créditos).
+Quando a ElevenLabs pula uma linha na 2ª rodada (aconteceu no Mar e nos Instrumentos) ou não canta a introdução, remonte com `examples/pm/pm_music_asm2.py`
+(segmentos com FADEIN/FADEOUT; o grito final "Pipoca mandou!" pode virar a introdução). Se o andamento não for 0,6 s/batida, sobrescreva `BEAT` no spec (ex.: `BEAT=0.583`).
+Textos: `python3 tools/pmtxtjson.py nome '{json com P1,K1,P2,K2,RUNT,OUTT,tema,tc,C}'` gera `nome_txt.json`. Exemplos novos: `mar_spec.js`, `transp_spec.js`, `instr_spec.js`
+(objetos presos nas mãos via `KIDS[n].aL.e`, no corpo via `KIDS[n].inner`; o arbusto de flores (8.5,6.5) pode ser escondido no spec quando atrapalha a câmera).
 
 ## Passo a passo
 ```
@@ -151,7 +158,7 @@ Descrição:
 ```
 
 ## Onde salvar
-- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 82).
+- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 85).
 - Computador do dono (se a sessão estiver ligada ao PC): `D:\Neto\Videos_Claude_RanaiTech\Youtube_AuAuBrincadeiras\video-N\` (mesmos arquivos).
 
 ## Publicação (vidIQ) — o mesmo vídeo vai para 3 contas, num único rascunho
