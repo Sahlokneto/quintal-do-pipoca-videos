@@ -34,6 +34,7 @@ Cada vídeo é **uma brincadeira infantil nova**, simples, engraçada, sem viol�
 · 71. Jogo de Argolas (9 garrafinhas, a última argola vira coleira do Pipoca) · 72. Corrida da Água (copinho até a garrafa, Pipoca bebe o balde e se sacode) · 73. Cinco Marias (saquinho na cabeça do Teo, Pipoca pega no ar)
 · 74. Torre de Blocos (Pipoca derruba com o bumbum, Teo levanta o Pipoca para pôr o último) · 75. Pega-Varetas (espirro do Pipoca espalha tudo, ele fica com a preta) · 76. Corrida de Pé de Lata (Pipoca em 4 latinhas ganha a corrida)
 · 77. Dominó Gigante (o rabo do Pipoca derruba e depois salva) · 78. Avião de Papel (Pipoca voa no avião gigante) · 79. Amigo Secreto de Natal (Pipoca escondido na caixa)
+· 86. Pula Poça (samba de contagem; Pipoca pula DENTRO do poção) · 87. Pega-Rabo (forró de eco; rabinhos de fita, Pipoca roda atrás do próprio rabo) · 88. Bola no Balde (bluegrass; Pipoca rouba a bola e depois vira goleiro com o balde na boca)
 (Também já existiu um Pique-Esconde fora do canal.)
 **Ideias ainda não usadas:** cama de gato, balança caixão, vivo ou morto (cuidado: parecido com Morto-Vivo),
 stop/adedonha desenhado, etc.
@@ -97,6 +98,7 @@ mudam a cada vídeo. "Pipoca Mandou" pode aparecer de vez em quando como UM dos 
    ou adapte o `examples/pm/pm_core.js` quando a estrutura for de comandos. Textos grandes na tela (refrão, palavras-chave) com `tools/pmtext.py`.
 5. Título/descrição/thumbnail no padrão, com o nome da música (não "Pipoca Mandou") e hashtags do tema.
 Regras de qualidade (roteiro, vertical, ninguém cortado, sem atravessar, card Siga no fim) continuam valendo.
+**Exemplos do novo formato (13/12):** `examples/poca` (contagem com números grandes, chuva, poças e splash), `examples/pegarabo` (pista elíptica por ângulo `EP/thK`, fitinhas presas na cintura que passam para a boca do Pipoca, Pipoca girando), `examples/balde` (arremessos com `TH`, bola que no fim da trajetória mira o balde "vivo" preso na boca do Pipoca, linha de giz). Textos grandes com `tools/pmtext.py` (`work/*_txt.json`). Músicas geradas como 3 nós num flow só + 1 transcrição das 3 concatenadas (~1.950 créditos no total). Cuidado na perseguição: a distância de "pega" precisa de ~1 unidade (gap 0.34 rad), senão o Pipoca entra dentro da criança.
 
 ## (HISTÓRICO) Formato "Pipoca Mandou" usado de 11/12 a 12/12/2026 — agora só um dos tipos possíveis, raramente
 (Foi o formato fixo por 2 dias; o dono pediu variedade em 12/12. Use a seção acima.)
@@ -177,7 +179,7 @@ Descrição:
 ```
 
 ## Onde salvar
-- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 85).
+- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 88).
 - Computador do dono (se a sessão estiver ligada ao PC): `D:\Neto\Videos_Claude_RanaiTech\Youtube_AuAuBrincadeiras\video-N\` (mesmos arquivos).
 
 ## Publicação (vidIQ) — o mesmo vídeo vai para 3 contas, num único rascunho
