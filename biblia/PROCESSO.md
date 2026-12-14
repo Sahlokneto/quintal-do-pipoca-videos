@@ -83,7 +83,7 @@ já os de Bíblia/história ficaram quase todos abaixo de 400 (casa de Davi 377,
 O que os campeões têm em comum: algo que a pessoa VÊ na missa + pergunta simples + (no rosa) data próxima, "domingo que vem".
 Ideias ainda não feitas (confirmar em fonte oficial antes): as 12 cruzes na parede da igreja (dedicação) ✅ · a relíquia de santo no altar ✅ ·
 a estola (padre reta × diácono atravessada) ✅ · o anel, a mitra e o báculo do bispo ✅ · por que o padre se deita no chão na ordenação ✅ (prostração: Sexta-feira Santa + ordenação) ·
-o óleo do crisma/batismo · a cruz de cinza · o véu do cálice · por que há poucas flores no Advento ✅. (Feitos em 11/12: `videos/2026-12-11-estola`, `-cruzes-na-parede`, `-flores-no-advento`.)
+o óleo do crisma/batismo · a cruz de cinza · o véu do cálice ✅ (14/12) · por que há poucas flores no Advento ✅. (Feitos em 11/12: `videos/2026-12-11-estola`, `-cruzes-na-parede`, `-flores-no-advento`.)
 Não repetir os ✅ da 2.1. Em 12/12 comparar os resultados com os dias anteriores e contar ao dono; manter ou não é decisão dele.
 **Resultado (Instagram, lido em 12/12 de manhã):** 11/12 (só rituais): estola 2.462 · cruzes 2.286 · flores 1.307 (média ≈ 2.018); 10/12: patena 1.571 · antífonas do Ó 1.430 · Loreto 290 (≈ 1.097); 09/12: pia 1.677 · Pai-Nosso 1.627 · capítulos 384 (≈ 1.229). Os de Bíblia/história/devoção seguem baixos (Jonas 244, Loreto 290, capítulos 384). Feitos em 12/12: `videos/2026-12-12-reliquia-no-altar`, `-padre-deitado-no-chao` e (livre, data do dia) `-guadalupe-tilma`.
 
@@ -196,6 +196,7 @@ Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_cre
 ## 7. Rotina diária (tarefa agendada; escala do dono, 23/11)
 - **Escala (dono, 07/12):** **3 vídeos TODO DIA: 12:00, 15:00 e 19:00** (Brasília, -03:00). O RanaiTech foi pausado.
   `python3 tools/escala.py` (na raiz do repositório) confirma os horários.
+  **14/12: o saldo do ElevenLabs (707 créditos, renova em 16/12) só deu para 1 vídeo (véu do cálice, 12:00).**
   **Saldo curto (dono, 09/12/2026):** a escala NÃO muda, tente sempre os 3 vídeos. Se o saldo do ElevenLabs não der para todos, faça os que couberem (na ordem 12:00, 19:00, 15:00) e avise o dono.
 - Orçamento ElevenLabs (Creator, ~121 mil caracteres/mês; RanaiTech usa ~13 mil/mês em dias alternados): cada vídeo
   ≈1.000–1.200 caracteres. Confira o saldo (`account_get_usage`) antes; se faltar menos de 1.300 × (vídeos de hoje)
