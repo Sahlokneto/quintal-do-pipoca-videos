@@ -205,6 +205,7 @@ Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_cre
 - **Escala (dono, 07/12):** **3 vídeos TODO DIA: 12:00, 15:00 e 19:00** (Brasília, -03:00). O RanaiTech foi pausado.
   `python3 tools/escala.py` (na raiz do repositório) confirma os horários.
   **14/12: o saldo do ElevenLabs (707 créditos, renova em 16/12) só deu para 1 vídeo (véu do cálice, 12:00).**
+  **15/12: saldo do ElevenLabs = 155 créditos (121.633 de 121.788 usados): não deu para nenhum vídeo; nada publicado. Renova em 16/12 às 13:34.**
   **Saldo curto (dono, 09/12/2026):** a escala NÃO muda, tente sempre os 3 vídeos. Se o saldo do ElevenLabs não der para todos, faça os que couberem (na ordem 12:00, 19:00, 15:00) e avise o dono.
 - Orçamento ElevenLabs (Creator, ~121 mil caracteres/mês; RanaiTech usa ~13 mil/mês em dias alternados): cada vídeo
   ≈1.000–1.200 caracteres. Confira o saldo (`account_get_usage`) antes; se faltar menos de 1.300 × (vídeos de hoje)
