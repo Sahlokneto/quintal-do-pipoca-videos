@@ -36,6 +36,7 @@ Cada vídeo é **uma brincadeira infantil nova**, simples, engraçada, sem viol�
 · 77. Dominó Gigante (o rabo do Pipoca derruba e depois salva) · 78. Avião de Papel (Pipoca voa no avião gigante) · 79. Amigo Secreto de Natal (Pipoca escondido na caixa)
 · 86. Pula Poça (samba de contagem; Pipoca pula DENTRO do poção) · 87. Pega-Rabo (forró de eco; rabinhos de fita, Pipoca roda atrás do próprio rabo) · 88. Bola no Balde (bluegrass; Pipoca rouba a bola e depois vira goleiro com o balde na boca)
 · 89. Pula-Pula / cama elástica (ska; cada um pula de um jeito, o Pipoca cai no meio e a turma voa) · 90. Caça aos Vaga-lumes (valsa, noite; vaga-lume pousa no nariz do Pipoca, soltam as luzinhas, Pipoca dorme) · 91. Escorrega na Lona (MPB de verão; sentado, de barriga, trenzinho; Pipoca desce de costas e cai na piscininha)
+· 92. Corrida de Caranguejo (eletrônica; barriga pra cima, Léo cai sentado, Pipoca de costas pedalando ganha e trava) · 93. Desenho com Giz (ciranda; sol/flor/casa/arco-íris, espirro e patinhas coloridas, contorno do Pipoca) · 94. Bandinha de Panelas (hip-hop acumulativo; panela/tampas/balde/chocalho, Pipoca uiva e toca frigideira com o rabo)
 (Também já existiu um Pique-Esconde fora do canal.)
 **Ideias ainda não usadas:** cama de gato, balança caixão, vivo ou morto (cuidado: parecido com Morto-Vivo),
 stop/adedonha desenhado, etc.
@@ -100,6 +101,7 @@ mudam a cada vídeo. "Pipoca Mandou" pode aparecer de vez em quando como UM dos 
 5. Título/descrição/thumbnail no padrão, com o nome da música (não "Pipoca Mandou") e hashtags do tema.
 Regras de qualidade (roteiro, vertical, ninguém cortado, sem atravessar, card Siga no fim) continuam valendo.
 **14/12 (vídeos 89-91):** a ElevenLabs estava com ~700 créditos (1 música custa ~620 sem transcrição; renova em 16/12) e as músicas do vidIQ (`vidiq_generate_music`) saem num endereço S3 que a rede da nuvem NÃO deixa baixar. Por isso os 3 vídeos usaram trilha sintetizada (`examples/pulapula|vagalume|lona/*_music.py`, ritmos diferentes) + balões de fala. Exemplos novos: `examples/pulapula` (cama elástica, pulos por estilo, lançamento), `examples/vagalume` (noite, luzinhas com halo, potinhos com PointLight), `examples/lona` (lona em y 0.15, deslizar sentado/de barriga, Pipoca de costas = roll PI com y+0.85). Loudnorm no áudio final: `ffmpeg -i x.mp4 -c:v copy -af loudnorm=I=-15:TP=-1.5 ...`.
+**15/12 (vídeos 92-94):** ElevenLabs ainda sem saldo (155 créditos) → trilhas sintetizadas de novo. Exemplos novos: `examples/caranguejo` (pose de caranguejo `crab(w,ph,mv)`: pitch -1.35, pernas/braços na vertical, corpo erguido; câmera `RC` que enquadra as posições atuais das crianças — de frente o caranguejo parece em pé, use ângulo diagonal), `examples/giz` (traços de giz com InstancedMesh revelado por `count`, patinhas por onde o Pipoca passa, contorno calculado de formas vistas de cima, Pipoca deitado), `examples/bandinha` (instrumentos presos nas mãos, batidas por `hitEnv(bt(t))` na grade do BPM, rabo controlado por `_tail` no EXTRA, notas musicais flutuando). Lembrete: rosto 'laugh' NÃO existe (só pose).
 **Exemplos do novo formato (13/12):** `examples/poca` (contagem com números grandes, chuva, poças e splash), `examples/pegarabo` (pista elíptica por ângulo `EP/thK`, fitinhas presas na cintura que passam para a boca do Pipoca, Pipoca girando), `examples/balde` (arremessos com `TH`, bola que no fim da trajetória mira o balde "vivo" preso na boca do Pipoca, linha de giz). Textos grandes com `tools/pmtext.py` (`work/*_txt.json`). Músicas geradas como 3 nós num flow só + 1 transcrição das 3 concatenadas (~1.950 créditos no total). Cuidado na perseguição: a distância de "pega" precisa de ~1 unidade (gap 0.34 rad), senão o Pipoca entra dentro da criança.
 
 ## (HISTÓRICO) Formato "Pipoca Mandou" usado de 11/12 a 12/12/2026 — agora só um dos tipos possíveis, raramente
@@ -181,7 +183,7 @@ Descrição:
 ```
 
 ## Onde salvar
-- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 91).
+- Repositório: `videos/video-N/` com `<nome>.mp4`, `thumb-<nome>.png`, `descricao.txt` (N continua a numeração; último = 94).
 - Computador do dono (se a sessão estiver ligada ao PC): `D:\Neto\Videos_Claude_RanaiTech\Youtube_AuAuBrincadeiras\video-N\` (mesmos arquivos).
 
 ## Publicação (vidIQ) — o mesmo vídeo vai para 3 contas, num único rascunho
