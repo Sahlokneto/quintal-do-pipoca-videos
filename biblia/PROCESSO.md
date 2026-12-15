@@ -91,6 +91,14 @@ Não repetir os ✅ da 2.1. Em 12/12 comparar os resultados com os dias anterior
 Quando um inscrito perguntar algo nos comentários, o dono pode pedir um vídeo-resposta: dizer na fala que a pergunta veio de um(a)
 inscrito(a) do canal no YouTube (o vídeo também vai para Instagram e TikTok), falar o nome e mostrar o @ no cartão da capa e no final,
 e fechar convidando: "Tem uma dúvida? Deixa nos comentários, que ela pode virar vídeo!". Exemplo: `videos/2026-12-03-batina-coroinha`.
+**PENDENTE (dono, 14/12/2026): vídeo-resposta ao Miguel F., seguidor do Instagram (pergunta por mensagem direta): "por que antigamente as fitas
+do missal eram coloridas?"** Fazer como o 1º vídeo (12:00) do primeiro dia com saldo no ElevenLabs (renova em 16/12/2026, ~13:35). Na fala, dizer que a pergunta
+veio do Miguel, seguidor do Instagram, e mostrar o usuário dele no cartão da capa e no final. O dono só mandou o print com o nome "Miguel F...", sem o @:
+se ninguém tiver passado o @, use "Miguel" e avise o dono. Ele já recebeu uma resposta escrita em 14/12. O que já se sabe: as fitas servem para o padre achar rápido
+as partes da missa; a cor costuma acompanhar as cores litúrgicas, mas é costume, não é regra (Sancta Missa: a cor "não tem importância especial";
+Liturgical Arts Journal 2021); num missal de 1946 (Lasance), dourado = Ordinário, verde/branco/vermelho/roxo = tempos e festas da mesma cor, preto = missas
+pelos falecidos. Fontes: liturgicalartsjournal.com/2021/07/sacristy-tips-every-jot-and-tittle-or.html · sanctamissa.org/vestments-missals ·
+wdtprs.com/2008/10/quaeritur-bought-a-baronius-missal-how-to-set-up-the-ribbons/. Depois de feito, marque ✅ aqui.
 **Respostas a comentários que dizem que o vídeo errou (dono, 04/12):** NUNCA dar razão ao comentarista (nada de "você tem razão"). Responder com educação explicando os costumes, a regra da Igreja e as fontes (ex.: IGMR 339: cada país define a veste de quem serve no altar; nomes e cores variam por lugar), sem afirmar nada falso.
 
 ### 2.2 Formato: SÓ 2D (decisão do dono, 23/11 — vídeos 3D cancelados)
