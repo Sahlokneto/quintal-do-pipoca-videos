@@ -1,0 +1,5 @@
+# Vídeo 110 — Bexiga d'Água (52 s) — maracatu 95 BPM, aprendizado dos opostos (perto/longe, alto/baixo, seco/molhado)
+Letra: "Bexiga d'água! Perto, pertinho, joga pra mim! Um passo pra trás! Longe assim! Joga bem alto, lá no céu! Caiu no Teo, virou chapéu! / Vai molhar! Quem vai deixar a bexiga estourar? Splash! Splash! Que delícia se refrescar! /
+Joga baixinho, rola no chão! A Bia pisou! Splash no dedão! Todo mundo molhado... Só o Pipoca sequinho... não, não, não! / O Pipoca achou a bexiga gigante! Deu um beijinho... um, dois, três... SPLASH! / Molhou! Molhou! ... a turma gargalhou!"
+Mapa: duas duplas de frente uma para a outra (Léo–Bia na frente, Duda–Teo atrás), Pipoca de guarda-chuvinha na frente. Ao fundo a mangueira enche a bexiga gigante o vídeo inteiro.
+5 perto · 7,4 longe · 11 Bia joga pro céu · 13,2 cai na cabeça do Teo e vira chapéu · 15 estoura; roda de passes · 20,1/20,7 splash no Léo e na Bia · 28 rola no chão, 30,8 Bia pisa · 34 Pipoca sequinho · 37 empurra a gigante · 40 beijinho · 42,2 SPLASH · 45 sacode · card Siga.

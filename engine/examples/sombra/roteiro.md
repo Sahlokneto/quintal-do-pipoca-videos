@@ -1,0 +1,5 @@
+# Vídeo 111 — Pisa na Sombra (58,6 s) — rock infantil 128 BPM, canção de gestos
+Letra: "O sol saiu, olha no chão! Tem uma sombra grudada no dedão! Levanta o braço! Ela levantou! Fica pequenininho! Ela encolheu! / Pisa, pisa, pisa na sombra! Corre, corre, que eu vou pisar! ... A minha sombra você não vai pegar! /
+Abre as asas! Virou passarinho! Bota orelhinha! Virou coelhinho! O Pipoca viu a dele e latiu: au, au, au! Pulou pra pegar... caiu de bumbum! / Veio uma nuvem... cadê a sombra? Sumiu! Foi embora a nuvem... a sombra voltou! / O sol baixou, a sombra cresceu... O Pipoca virou gigante! Uau!" + refrão repetido (juntar.py).
+Mapa: sol ATRÁS da turma, sombras de verdade caindo para a câmera num piso claro; 2 crianças na frente, 2 atrás, Pipoca na frente.
+0 nasce o sol, sombras encolhem · 5 tentam descolar a sombra do pé · 7 braços · 9 agachados · 11 pisões e corrida · 22 passarinho/coelhinho · 27,4 Pipoca late · 30,5 nuvem · 35,6 volta · 43,6 pôr do sol · 46 sombra gigante do Pipoca · 49,4 todos pisam nela · card Siga.
