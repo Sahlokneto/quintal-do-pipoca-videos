@@ -197,13 +197,22 @@ NUNCA usar o conector vidIQ antigo (é do Pipoca/RanaiTech) para este canal.
 | Instagram | @segredosdaescritura | 30023239467279032 |
 | TikTok | Segredos da Escritura Bíblica | _000BrE_LvCDnZf0LdK-00hFq_NtMVunMm0M |
 | YouTube | @segredosescritura | UCquG2Dl9xeQEk5_uvwJaAAg |
-**Limite do vidIQ grátis: 3 envios ao YouTube por dia** (zera à meia-noite do Pacífico = 05:00 de Brasília). A escala já
-usa no máximo 3; nunca agende um 4º vídeo no YouTube no mesmo dia. Instagram e TikTok não têm esse limite.
-Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_create` com os 3 destinos → publicar só após aprovação do dono.
+**Limite do vidIQ grátis: 3 envios ao YouTube por dia** (zera à meia-noite do Pacífico = 05:00 de Brasília). Dos 5 vídeos do dia, só os
+das 12:00, 15:00 e 19:00 vão ao YouTube; nunca agende um 4º no mesmo dia. Instagram e TikTok não têm esse limite.
+Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_create` com os 3 destinos → publicar direto, sem esperar aprovação (dono, 07/12).
 
 ## 7. Rotina diária (tarefa agendada; escala do dono, 23/11)
-- **Escala (dono, 07/12):** **3 vídeos TODO DIA: 12:00, 15:00 e 19:00** (Brasília, -03:00). O RanaiTech foi pausado.
-  `python3 tools/escala.py` (na raiz do repositório) confirma os horários.
+- **Escala (dono, 21/12/2026): 5 vídeos TODO DIA: 09:00, 12:00, 15:00, 19:00 e 21:00** (Brasília, -03:00). Antes eram 3 (07/12). O RanaiTech e o
+  Quintal do Pipoca estão parados: todo o saldo do ElevenLabs é deste canal. `python3 tools/escala.py` (na raiz do repositório) confirma os horários.
+  - **YouTube só nos vídeos das 12:00, 15:00 e 19:00** (limite de 3 por dia do vidIQ grátis). Os das 09:00 e 21:00 saem só no Instagram e no TikTok.
+  - **Mistura dos 5:** pelo menos 3 de ritos e costumes da Igreja (coisas que a pessoa VÊ na missa), no máximo 2 de outros tipos; assuntos e gestos/objetos
+    diferentes entre si; 5 paletas diferentes no dia (e a do 1º diferente da última do dia anterior). A qualidade não cai: se faltar tema bom ou bem
+    comprovado, faça menos vídeos e avise o dono.
+  - **Trava do saldo:** toda manhã rode `account_get_usage`, some o custo do 1º roteiro com `estimate_only` e rode
+    `python3 biblia/tools/saldo.py <usado> <limite> <reset_unix> <custo_por_video>`: ele diz quantos vídeos fazer hoje. Se der menos de 5, avise o dono e
+    corte nesta ordem: 21:00, 09:00, 15:00, 19:00 (o das 12:00 fica por último).
+  - **Conta de 21/12:** cada vídeo ≈ 616 créditos (1.847 pelos 3), com o desconto de 50% do conector (promoção sem data para acabar; sem ele ≈ 1.230 e só
+    cabem uns 3 por dia). Saldo em 21/12: 100.150 até 16/01/2027 às 13:34.
   **14/12: o saldo do ElevenLabs (707 créditos, renova em 16/12) só deu para 1 vídeo (véu do cálice, 12:00).**
   **15/12: saldo do ElevenLabs = 155 créditos (121.633 de 121.788 usados): não deu para nenhum vídeo; nada publicado. Renova em 16/12 às 13:34.**
   **16/12: o saldo renovou às 13:34; roteiros e cenas foram preparados de manhã e a voz gravada depois disso. O vídeo das 12:00 (fitas do missal) saiu na hora, ~13:55; 15:00 e 19:00 agendados normalmente.**
@@ -212,10 +221,8 @@ Fluxo: `vidiq_video_upload` (URL raw do GitHub) → `vidiq_social_post_draft_cre
   **19/12: 3 vídeos: por que a missa se chama missa (12:00), o boi e o burro do presépio (15:00), Kalenda de Natal (19:00). Desenhos novos: padre/cantor de frente (`padreF`), mãos abertas (`mao`, `braco`), estábulo e presépio grandes (`estabulo`, `cena`), arca e arco-íris, templo grego.**
   **20/12: 3 vídeos: em pé no Evangelho (12:00), árvore de Natal e Adão e Eva (15:00), cálice dourado por dentro (19:00). Desenhos novos: cálice com a boca aberta em vários materiais (`calix`), pinheiro grande com maçãs/hóstias/bolas (`pinheiro`), palco com cortina, vila medieval com neve, Basílica de São Pedro (`saoPedro`), cavaleiros com espada (`cav`), bancos com gente sentada que se levanta. Voz pelo conector `ElevenLabs-eb9d1979`.**
   **21/12: 3 vídeos: a grade do confessionário (12:00), o galo na torre (15:00), a cestinha da missa (19:00). Desenhos novos: confessionário em corte e de frente (`corte`, `conf`, `grade`), padre sentado (`cadeiraP`), cardeal, galo dourado/cobre (`galo`, `haste`, `torre`, `igrejinha`), cestinha com dinheiro (`cesta`, `segura`), cofre, altar com credência. Voz pelo conector `ElevenLabs-eb9d1979`.**
-  **Saldo curto (dono, 09/12/2026):** a escala NÃO muda, tente sempre os 3 vídeos. Se o saldo do ElevenLabs não der para todos, faça os que couberem (na ordem 12:00, 19:00, 15:00) e avise o dono.
-- Orçamento ElevenLabs (Creator, ~121 mil caracteres/mês; RanaiTech usa ~13 mil/mês em dias alternados): cada vídeo
-  ≈1.000–1.200 caracteres. Confira o saldo (`account_get_usage`) antes; se faltar menos de 1.300 × (vídeos de hoje)
-  até o limite, faça só o que couber e avise o dono.
+  **Saldo curto (dono, 09/12/2026):** a escala não muda; faça os que couberem e avise o dono (desde 21/12, quem decide a quantidade do dia é a trava do saldo acima).
+- Orçamento ElevenLabs (Creator, ~121 mil créditos por mês, só deste canal): ver a trava do saldo na escala acima.
 - Os vídeos do dia: seguir a PRIORIDADE e o TESTE da seção 2.1 (pelo menos 2 de ritos e costumes da Igreja), subtipos diferentes, **paletas diferentes
   entre si e do último vídeo**. Tudo em 2D.
 - Arquivos: `biblia/videos/AAAA-MM-DD-<slug>/` com `<slug>.mp4`, `legenda.txt` (com a paleta e "2D"/"3D"), `fontes.txt`,
