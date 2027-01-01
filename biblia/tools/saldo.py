@@ -1,7 +1,7 @@
 # saldo.py — quantos vídeos cabem HOJE sem faltar saldo até a renovação do ElevenLabs (trava pedida em 21/12/2026).
 # Uso: python3 biblia/tools/saldo.py <character_count> <character_limit> <next_character_count_reset_unix> [custo_por_video]
 #   Os 3 primeiros números vêm de account_get_usage. custo_por_video: some o custo das 8 falas do 1º vídeo
-#   (creative_generate_speech com estimate_only true). Sem ele, usa 616 (medido em 21/12, com 50% de desconto; sem o desconto ≈ 1.230).
+#   (creative_generate_speech com estimate_only true). Sem ele, usa 616 (medido em 21/12, com 50% de desconto). Desde 01/01/2027 o desconto acabou: use ≈ 1.232 (1 crédito por caractere).
 # Imprime JSON: "videos" = quantos fazer hoje (de 0 até o máximo da escala).
 import sys, json, math, datetime, zoneinfo
 MAX = 5
